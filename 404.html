@@ -637,14 +637,41 @@ tbody tr:last-child td { border-bottom: 0; }
     return (mq && mq.matches) ? 'dark' : 'light';
   }
 
-  function syncGiscus(dark) {
-    var frame = document.querySelector('iframe.giscus-frame');
-    if (frame && frame.contentWindow) {
-      frame.contentWindow.postMessage(
-        { giscus: { setConfig: { theme: dark ? 'dark_dimmed' : 'light' } } },
-        'https://giscus.app');
-    }
+  var giscusReady = false;
+  var giscusTheme = null;
+
+  function giscusWantedTheme() {
+    return currentTheme() === 'dark' ? 'dark_dimmed' : 'light';
   }
+
+  function postGiscusTheme(theme) {
+    var frame = document.querySelector('iframe.giscus-frame');
+    if (!frame || !frame.contentWindow) return false;
+    frame.contentWindow.postMessage(
+      { giscus: { setConfig: { theme: theme } } },
+      'https://giscus.app');
+    giscusTheme = theme;
+    return true;
+  }
+
+  function syncGiscus(force) {
+    var theme = giscusWantedTheme();
+    if (!force && !giscusReady) return;
+    if (!force && theme === giscusTheme) return;
+    postGiscusTheme(theme);
+  }
+
+  // giscus 위젯은 lazy 로딩이라 늦게 뜬다. 위젯이 준비를 알리면(discussion 메시지)
+  // 그때 현재 테마로 맞춰 다크모드가 어긋나지 않게 한다.
+  window.addEventListener('message', function (e) {
+    if (e.origin !== 'https://giscus.app') return;
+    var d = e.data;
+    if (d && d.giscus && d.giscus.discussion) {
+      var theme = giscusWantedTheme();
+      if (!giscusReady || theme !== giscusTheme) postGiscusTheme(theme);
+      giscusReady = true;
+    }
+  });
 
   function paintTheme() {
     var dark = currentTheme() === 'dark';
@@ -660,7 +687,7 @@ tbody tr:last-child td { border-bottom: 0; }
     }
     var meta = document.querySelector('meta[name="theme-color"]');
     if (meta) meta.setAttribute('content', dark ? '#121417' : '#fbfaf6');
-    syncGiscus(dark);
+    syncGiscus(true);
   }
 
   paintTheme();

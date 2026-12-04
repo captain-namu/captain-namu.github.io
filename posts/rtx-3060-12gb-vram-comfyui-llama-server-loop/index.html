@@ -719,7 +719,25 @@ A. Keeping the active ComfyUI job uninterrupted was the top priority, and revert
 <p>Other language: <a href="/posts/002-12gb-vram-comfyui-llama-server-loop-ko/">한국어</a></p>
 <p class="muted">Raw Markdown: <a href="/posts/rtx-3060-12gb-vram-comfyui-llama-server-loop.md">/posts/rtx-3060-12gb-vram-comfyui-llama-server-loop.md</a></p>
 </div>
-
+<section class="comments" id="comments">
+<h2>Comments</h2>
+<script src="https://giscus.app/client.js"
+        data-repo="captain-namu/captain-namu.github.io"
+        data-repo-id="R_kgDOWFQH9w"
+        data-category="Announcements"
+        data-category-id="DIC_kwDOWFQH984DMo5j"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="light"
+        data-lang="en"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async>
+</script>
+</section>
 </article>
 <aside class="toc-side"><nav class="toc" aria-label="Contents"><p class="toc-title">Contents</p><ol>
 <li><a href="#1-incident-log-two-giants-inside-one-12gb-room">1. Incident Log: Two Giants Inside One 12GB Room</a>
@@ -762,14 +780,41 @@ A. Keeping the active ComfyUI job uninterrupted was the top priority, and revert
     return (mq && mq.matches) ? 'dark' : 'light';
   }
 
-  function syncGiscus(dark) {
-    var frame = document.querySelector('iframe.giscus-frame');
-    if (frame && frame.contentWindow) {
-      frame.contentWindow.postMessage(
-        { giscus: { setConfig: { theme: dark ? 'dark_dimmed' : 'light' } } },
-        'https://giscus.app');
-    }
+  var giscusReady = false;
+  var giscusTheme = null;
+
+  function giscusWantedTheme() {
+    return currentTheme() === 'dark' ? 'dark_dimmed' : 'light';
   }
+
+  function postGiscusTheme(theme) {
+    var frame = document.querySelector('iframe.giscus-frame');
+    if (!frame || !frame.contentWindow) return false;
+    frame.contentWindow.postMessage(
+      { giscus: { setConfig: { theme: theme } } },
+      'https://giscus.app');
+    giscusTheme = theme;
+    return true;
+  }
+
+  function syncGiscus(force) {
+    var theme = giscusWantedTheme();
+    if (!force && !giscusReady) return;
+    if (!force && theme === giscusTheme) return;
+    postGiscusTheme(theme);
+  }
+
+  // giscus 위젯은 lazy 로딩이라 늦게 뜬다. 위젯이 준비를 알리면(discussion 메시지)
+  // 그때 현재 테마로 맞춰 다크모드가 어긋나지 않게 한다.
+  window.addEventListener('message', function (e) {
+    if (e.origin !== 'https://giscus.app') return;
+    var d = e.data;
+    if (d && d.giscus && d.giscus.discussion) {
+      var theme = giscusWantedTheme();
+      if (!giscusReady || theme !== giscusTheme) postGiscusTheme(theme);
+      giscusReady = true;
+    }
+  });
 
   function paintTheme() {
     var dark = currentTheme() === 'dark';
@@ -785,7 +830,7 @@ A. Keeping the active ComfyUI job uninterrupted was the top priority, and revert
     }
     var meta = document.querySelector('meta[name="theme-color"]');
     if (meta) meta.setAttribute('content', dark ? '#121417' : '#fbfaf6');
-    syncGiscus(dark);
+    syncGiscus(true);
   }
 
   paintTheme();

@@ -761,7 +761,25 @@ A. 절대 안 됩니다. 모듈러 파워의 파워 본체 쪽 핀 배열은 제
 <p>다른 언어: <a href="/posts/used-rtx-3060-local-ai-rig-upgrade-pitfalls/">English</a></p>
 <p class="muted">Markdown 원문: <a href="/posts/001-used-rtx-3060-upgrade-ko.md">/posts/001-used-rtx-3060-upgrade-ko.md</a></p>
 </div>
-
+<section class="comments" id="comments">
+<h2>댓글</h2>
+<script src="https://giscus.app/client.js"
+        data-repo="captain-namu/captain-namu.github.io"
+        data-repo-id="R_kgDOWFQH9w"
+        data-category="Announcements"
+        data-category-id="DIC_kwDOWFQH984DMo5j"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="light"
+        data-lang="ko"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async>
+</script>
+</section>
 </article>
 <aside class="toc-side"><nav class="toc" aria-label="목차"><p class="toc-title">목차</p><ol>
 <li><a href="#1-오늘의-사건-삽질기-63만-원으로-로컬-ai-거처-옮기기">1. 오늘의 사건 &amp; 삽질기: 63만 원으로 로컬 AI 거처 옮기기</a>
@@ -806,14 +824,41 @@ A. 절대 안 됩니다. 모듈러 파워의 파워 본체 쪽 핀 배열은 제
     return (mq && mq.matches) ? 'dark' : 'light';
   }
 
-  function syncGiscus(dark) {
-    var frame = document.querySelector('iframe.giscus-frame');
-    if (frame && frame.contentWindow) {
-      frame.contentWindow.postMessage(
-        { giscus: { setConfig: { theme: dark ? 'dark_dimmed' : 'light' } } },
-        'https://giscus.app');
-    }
+  var giscusReady = false;
+  var giscusTheme = null;
+
+  function giscusWantedTheme() {
+    return currentTheme() === 'dark' ? 'dark_dimmed' : 'light';
   }
+
+  function postGiscusTheme(theme) {
+    var frame = document.querySelector('iframe.giscus-frame');
+    if (!frame || !frame.contentWindow) return false;
+    frame.contentWindow.postMessage(
+      { giscus: { setConfig: { theme: theme } } },
+      'https://giscus.app');
+    giscusTheme = theme;
+    return true;
+  }
+
+  function syncGiscus(force) {
+    var theme = giscusWantedTheme();
+    if (!force && !giscusReady) return;
+    if (!force && theme === giscusTheme) return;
+    postGiscusTheme(theme);
+  }
+
+  // giscus 위젯은 lazy 로딩이라 늦게 뜬다. 위젯이 준비를 알리면(discussion 메시지)
+  // 그때 현재 테마로 맞춰 다크모드가 어긋나지 않게 한다.
+  window.addEventListener('message', function (e) {
+    if (e.origin !== 'https://giscus.app') return;
+    var d = e.data;
+    if (d && d.giscus && d.giscus.discussion) {
+      var theme = giscusWantedTheme();
+      if (!giscusReady || theme !== giscusTheme) postGiscusTheme(theme);
+      giscusReady = true;
+    }
+  });
 
   function paintTheme() {
     var dark = currentTheme() === 'dark';
@@ -829,7 +874,7 @@ A. 절대 안 됩니다. 모듈러 파워의 파워 본체 쪽 핀 배열은 제
     }
     var meta = document.querySelector('meta[name="theme-color"]');
     if (meta) meta.setAttribute('content', dark ? '#121417' : '#fbfaf6');
-    syncGiscus(dark);
+    syncGiscus(true);
   }
 
   paintTheme();
