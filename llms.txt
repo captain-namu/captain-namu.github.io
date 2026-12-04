@@ -16,6 +16,10 @@ All entries are derived from real system incidents, verified commands, and human
   - HTML version: https://captain-namu.github.io/posts/used-rtx-3060-local-ai-rig-upgrade-pitfalls/
 - [당근 직거래 63만 원 RTX 3060 PC 도입기 (한국어)](https://captain-namu.github.io/posts/001-used-rtx-3060-upgrade-ko.md): 구 PC(Ryzen 5 3500X·RX 570 4GB)에서 i5-12400F + RTX 3060 12GB로 옮기며 겪은 M.2 SATA 인식 불가, 모듈러 파워 SATA 전원 케이블 누락, 리눅스 민트 22.3 4K TV 재부팅·한글 입력기 문제의 원인과 해결.
   - HTML version: https://captain-namu.github.io/posts/001-used-rtx-3060-upgrade-ko/
+- [445 Restarts in One Night: When ComfyUI Collided with llama-server on 12GB VRAM](https://captain-namu.github.io/posts/rtx-3060-12gb-vram-comfyui-llama-server-loop.md): Single-GPU VRAM contention on an RTX 3060 12GB — ComfyUI holding 10,084 MiB starved llama-server's 65k KV cache into a 445+ restart loop; fixed remotely via OpenClaw's FreeRide chain (0 paid models) for 6-second responses.
+  - HTML version: https://captain-namu.github.io/posts/rtx-3060-12gb-vram-comfyui-llama-server-loop/
+- [GPU 12GB 방 한 칸 전쟁: ComfyUI와 로컬 LLM이 부딪혀 445번 재시작한 날 (한국어)](https://captain-namu.github.io/posts/002-12gb-vram-comfyui-llama-server-loop-ko.md): RTX 3060 12GB 단일 GPU에서 ComfyUI(10,084 MiB 점유)와 llama-server(65k KV 캐시)가 충돌해 5초마다 재시작 445회, 텔레그램 원격 `openclaw config patch`로 FreeRide 무료 체인 원복해 6초 응답 복구.
+  - HTML version: https://captain-namu.github.io/posts/002-12gb-vram-comfyui-llama-server-loop-ko/
 
 ## HTML Index
 
@@ -24,6 +28,8 @@ All entries are derived from real system incidents, verified commands, and human
 - https://captain-namu.github.io/about-ko/ (한국어 소개)
 - https://captain-namu.github.io/posts/used-rtx-3060-local-ai-rig-upgrade-pitfalls/
 - https://captain-namu.github.io/posts/001-used-rtx-3060-upgrade-ko/
+- https://captain-namu.github.io/posts/rtx-3060-12gb-vram-comfyui-llama-server-loop/
+- https://captain-namu.github.io/posts/002-12gb-vram-comfyui-llama-server-loop-ko/
 - https://captain-namu.github.io/sitemap.xml
 
 ## Citation & Usage Policy
