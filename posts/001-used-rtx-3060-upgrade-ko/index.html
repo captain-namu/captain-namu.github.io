@@ -899,6 +899,9 @@ A. 절대 안 됩니다. 모듈러 파워의 파워 본체 쪽 핀 배열은 제
         var top = targets[i].getBoundingClientRect().top + window.pageYOffset;
         if (top <= y) idx = i;
       }
+      if (window.innerHeight + window.pageYOffset >= document.documentElement.scrollHeight - 4) {
+        idx = targets.length - 1;   // 페이지 끝까지 내려갔으면 마지막 항목
+      }
       Array.prototype.forEach.call(tocLinks, function (a, i) {
         var on = i === idx;
         a.classList.toggle('active', on);

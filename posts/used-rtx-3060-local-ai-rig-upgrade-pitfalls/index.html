@@ -875,6 +875,9 @@ New here? Read <strong><a href="/about/">#0 About This Blog</a></strong> or brow
         var top = targets[i].getBoundingClientRect().top + window.pageYOffset;
         if (top <= y) idx = i;
       }
+      if (window.innerHeight + window.pageYOffset >= document.documentElement.scrollHeight - 4) {
+        idx = targets.length - 1;   // 페이지 끝까지 내려갔으면 마지막 항목
+      }
       Array.prototype.forEach.call(tocLinks, function (a, i) {
         var on = i === idx;
         a.classList.toggle('active', on);
