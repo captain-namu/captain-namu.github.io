@@ -6,7 +6,7 @@
     <description>Field-tested troubleshooting notes from a non-developer operator and his AI assistant team.</description>
     <atom:link href="https://captain-namu.github.io/feed-en.xml" rel="self" type="application/rss+xml"/>
       <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 18:51:07 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 18:54:14 +0900</lastBuildDate>
     <generator>blog-build/build.py</generator>
     <item>
       <title>445 Restarts in One Night: When ComfyUI Collided with llama-server on 12GB VRAM</title>

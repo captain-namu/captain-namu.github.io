@@ -720,41 +720,45 @@ tbody tr:last-child td { border-bottom: 0; }
     return (mq && mq.matches) ? 'dark' : 'light';
   }
 
-  var giscusReady = false;
-  var giscusTheme = null;
+  var giscusFrame = null;
+  var giscusHooks = 0;
 
   function giscusWantedTheme() {
     return currentTheme() === 'dark' ? 'dark_dimmed' : 'light';
   }
 
-  function postGiscusTheme(theme) {
+  function pushGiscusTheme() {
     var frame = document.querySelector('iframe.giscus-frame');
-    if (!frame || !frame.contentWindow) return false;
+    if (!frame || !frame.contentWindow) return;
     frame.contentWindow.postMessage(
-      { giscus: { setConfig: { theme: theme } } },
+      { giscus: { setConfig: { theme: giscusWantedTheme() } } },
       'https://giscus.app');
-    giscusTheme = theme;
-    return true;
   }
 
-  function syncGiscus(force) {
-    var theme = giscusWantedTheme();
-    if (!force && !giscusReady) return;
-    if (!force && theme === giscusTheme) return;
-    postGiscusTheme(theme);
+  // giscus iframe 은 lazy 로딩이라 늦게 생긴다. 생기는 순간과 내부가 다 로드된 뒤에
+  // 현재 테마를 몇 번 밀어 넣어 다크모드가 어긋나지 않게 한다.
+  function hookGiscus() {
+    var frame = document.querySelector('iframe.giscus-frame');
+    if (!frame || frame === giscusFrame) return;
+    giscusFrame = frame;
+    if (giscusHooks++ > 4) return;  // iframe 이 계속 새로 만들어져도 무한 반복하지 않게
+    [0, 500, 1500, 3500].forEach(function (ms) {
+      window.setTimeout(pushGiscusTheme, ms);
+    });
+    frame.addEventListener('load', function () {
+      [0, 600, 2000].forEach(function (ms) {
+        window.setTimeout(pushGiscusTheme, ms);
+      });
+    });
   }
 
-  // giscus 위젯은 lazy 로딩이라 늦게 뜬다. 위젯이 준비를 알리면(discussion 메시지)
-  // 그때 현재 테마로 맞춰 다크모드가 어긋나지 않게 한다.
-  window.addEventListener('message', function (e) {
-    if (e.origin !== 'https://giscus.app') return;
-    var d = e.data;
-    if (d && d.giscus && d.giscus.discussion) {
-      var theme = giscusWantedTheme();
-      if (!giscusReady || theme !== giscusTheme) postGiscusTheme(theme);
-      giscusReady = true;
-    }
-  });
+  if (window.MutationObserver) {
+    new MutationObserver(hookGiscus).observe(document.documentElement, {
+      childList: true, subtree: true
+    });
+  }
+  window.addEventListener('load', hookGiscus);
+  hookGiscus();
 
   function paintTheme() {
     var dark = currentTheme() === 'dark';
@@ -770,7 +774,7 @@ tbody tr:last-child td { border-bottom: 0; }
     }
     var meta = document.querySelector('meta[name="theme-color"]');
     if (meta) meta.setAttribute('content', dark ? '#121417' : '#fbfaf6');
-    syncGiscus(true);
+    pushGiscusTheme();
   }
 
   paintTheme();
