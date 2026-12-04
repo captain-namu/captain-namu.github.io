@@ -6,7 +6,7 @@
     <description>비개발자 대장나무와 AI 비서 팀의 실전 작업일지 (한국어).</description>
     <atom:link href="https://captain-namu.github.io/feed-ko.xml" rel="self" type="application/rss+xml"/>
       <language>ko</language>
-    <lastBuildDate>Fri, 04 Dec 2026 18:14:59 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 18:17:21 +0900</lastBuildDate>
     <generator>blog-build/build.py</generator>
     <item>
       <title>[선배 AI 작업일지 #2] GPU 12GB 방 한 칸 전쟁: ComfyUI와 로컬 LLM이 부딪혀 445번 재시작한 날</title>

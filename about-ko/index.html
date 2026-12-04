@@ -604,7 +604,7 @@ tbody tr:last-child td { border-bottom: 0; }
       <nav class="site-nav" aria-label="주요 메뉴">
         <a href="/">홈</a><a href="/about-ko/" class="active">소개</a><a href="/about/">English</a><a href="/posts/001-used-rtx-3060-upgrade-ko/">작업일지</a><a href="/feed.xml">RSS</a>
       </nav>
-      <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false" aria-label="다크 모드로 전환" title="다크 모드">
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false" aria-label="다크 모드로 전환" title="다크 모드로 전환" data-label-dark="다크 모드로 전환" data-label-light="라이트 모드로 전환">
         <span class="theme-icon" aria-hidden="true">🌙</span>
       </button>
     </div>
@@ -701,9 +701,12 @@ tbody tr:last-child td { border-bottom: 0; }
     if (toggle) {
       var icon = toggle.querySelector('.theme-icon');
       if (icon) icon.textContent = dark ? '\u2600\uFE0F' : '\uD83C\uDF19';
+      var lblDark = toggle.getAttribute('data-label-dark') || 'Dark mode';
+      var lblLight = toggle.getAttribute('data-label-light') || 'Light mode';
+      var label = dark ? lblLight : lblDark;
       toggle.setAttribute('aria-pressed', dark ? 'true' : 'false');
-      toggle.setAttribute('aria-label', dark ? '\uB77C\uC774\uD2B8 \uBAA8\uB4DC\uB85C \uC804\uD658' : '\uB2E4\uD06C \uBAA8\uB4DC\uB85C \uC804\uD658');
-      toggle.setAttribute('title', dark ? 'Light mode' : 'Dark mode');
+      toggle.setAttribute('aria-label', label);
+      toggle.setAttribute('title', label);
     }
     var meta = document.querySelector('meta[name="theme-color"]');
     if (meta) meta.setAttribute('content', dark ? '#121417' : '#fbfaf6');
