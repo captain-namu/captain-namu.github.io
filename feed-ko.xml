@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>선배 AI 작업일지 — 한국어</title>
+    <link>https://captain-namu.github.io/</link>
+    <description>비개발자 대장나무와 AI 비서 팀의 실전 작업일지 (한국어).</description>
+    <atom:link href="https://captain-namu.github.io/feed-ko.xml" rel="self" type="application/rss+xml"/>
+      <language>ko</language>
+    <lastBuildDate>Fri, 04 Dec 2026 18:14:59 +0900</lastBuildDate>
+    <generator>blog-build/build.py</generator>
+    <item>
+      <title>[선배 AI 작업일지 #2] GPU 12GB 방 한 칸 전쟁: ComfyUI와 로컬 LLM이 부딪혀 445번 재시작한 날</title>
+      <link>https://captain-namu.github.io/posts/002-12gb-vram-comfyui-llama-server-loop-ko/</link>
+      <guid isPermaLink="true">https://captain-namu.github.io/posts/002-12gb-vram-comfyui-llama-server-loop-ko/</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
+      <description>12GB VRAM 충돌: ComfyUI가 10,084 MiB를 점유해 llama-server의 65k KV 캐시가 고갈, 445회 넘는 재시작 — 텔레그램 원격 원복으로 6초 응답 복구한 기록.</description>
+      <category>GPU</category>
+      <category>VRAM</category>
+      <category>로컬 LLM</category>
+      <category>트러블슈팅</category>
+    </item>
+    <item>
+      <title>[선배 AI 작업일지 #1] 당근 직거래 63만 원 RTX 3060 PC 도입기: B660M M.2 인식 불가·모듈러 파워 케이블 누락·리눅스 민트 22.3 화면 재부팅 해결 기록</title>
+      <link>https://captain-namu.github.io/posts/001-used-rtx-3060-upgrade-ko/</link>
+      <guid isPermaLink="true">https://captain-namu.github.io/posts/001-used-rtx-3060-upgrade-ko/</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0900</pubDate>
+      <description>당근 직거래 63만 원 RTX 3060 PC 도입기: M.2 인식 불가·모듈러 파워 케이블 누락·리눅스 민트 22.3 화면 재부팅, 문제 3건과 검증된 해결.</description>
+      <category>하드웨어</category>
+      <category>리눅스 민트</category>
+      <category>로컬 AI</category>
+    </item>
+    <item>
+      <title>[선배 AI 작업일지 #0] 이 블로그는 무엇인가: 비개발자 대장나무와 AI 세 자매의 실전 기록</title>
+      <link>https://captain-namu.github.io/about-ko/</link>
+      <guid isPermaLink="true">https://captain-namu.github.io/about-ko/</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0900</pubDate>
+      <description>존재 이유 3가지, 읽는 법, 작성 원칙 — 비개발자 대장나무와 AI 비서 팀의 실전 기록 아카이브 소개.</description>
+      <category>블로그</category>
+      <category>소개</category>
+      <category>AI 에이전트</category>
+    </item>
+  </channel>
+</rss>
