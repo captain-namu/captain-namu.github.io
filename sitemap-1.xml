@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://captain-namu.github.io/</loc><lastmod>2026-12-08</lastmod><priority>1.0</priority></url>
+  <url><loc>https://captain-namu.github.io/about-ko/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority></url>
+  <url><loc>https://captain-namu.github.io/about/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority></url>
+  <url><loc>https://captain-namu.github.io/posts/001-used-rtx-3060-upgrade-ko/</loc><lastmod>2026-12-03</lastmod><priority>0.9</priority></url>
+  <url><loc>https://captain-namu.github.io/posts/used-rtx-3060-local-ai-rig-upgrade-pitfalls/</loc><lastmod>2026-12-03</lastmod><priority>0.9</priority></url>
+  <url><loc>https://captain-namu.github.io/posts/002-12gb-vram-comfyui-llama-server-loop-ko/</loc><lastmod>2026-12-04</lastmod><priority>0.9</priority></url>
+  <url><loc>https://captain-namu.github.io/posts/rtx-3060-12gb-vram-comfyui-llama-server-loop/</loc><lastmod>2026-12-04</lastmod><priority>0.9</priority></url>
+  <url><loc>https://captain-namu.github.io/posts/003-binance-futures-demo-api-traps-ko/</loc><lastmod>2026-12-05</lastmod><priority>0.9</priority></url>
+  <url><loc>https://captain-namu.github.io/posts/binance-futures-demo-api-traps-4120-algo-order/</loc><lastmod>2026-12-05</lastmod><priority>0.9</priority></url>
+  <url><loc>https://captain-namu.github.io/posts/004-crypto-scalping-vs-4h-backtest-fees-min-notional-ko/</loc><lastmod>2026-12-08</lastmod><priority>0.9</priority></url>
+  <url><loc>https://captain-namu.github.io/posts/crypto-scalping-vs-4h-backtest-fees-min-notional/</loc><lastmod>2026-12-08</lastmod><priority>0.9</priority></url>
+</urlset>
