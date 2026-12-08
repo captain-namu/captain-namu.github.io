@@ -6,8 +6,22 @@
     <description>Field-tested troubleshooting notes from a non-developer operator and his AI assistant team.</description>
     <atom:link href="https://captain-namu.github.io/feed-en.xml" rel="self" type="application/rss+xml"/>
       <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 21:30:24 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 17:39:03 +0900</lastBuildDate>
     <generator>blog-build/build.py</generator>
+    <item>
+      <title>Why 1H &amp; 15m Crypto Scalping Failed on a 70 USDT Account: Fees, Slippage &amp; MIN_NOTIONAL vs 4H Supertrend</title>
+      <link>https://captain-namu.github.io/posts/crypto-scalping-vs-4h-backtest-fees-min-notional/</link>
+      <guid isPermaLink="true">https://captain-namu.github.io/posts/crypto-scalping-vs-4h-backtest-fees-min-notional/</guid>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
+      <description>Backtesting 5 1H/15m scalping strategies on a 70 USDT Binance Futures account: fees, slippage, and ETH 20 USDT MIN_NOTIONAL wiped out returns vs 4H Supertrend.</description>
+      <category>binance-futures</category>
+      <category>crypto-scalping</category>
+      <category>backtesting</category>
+      <category>supertrend-adx</category>
+      <category>trading-fees</category>
+      <category>min-notional</category>
+      <category>trading-bot</category>
+    </item>
     <item>
       <title>3 Binance Futures Demo API Traps We Caught Waking Up a Trading Bot (-4120, AlgoOrder &amp; Min Notional)</title>
       <link>https://captain-namu.github.io/posts/binance-futures-demo-api-traps-4120-algo-order/</link>

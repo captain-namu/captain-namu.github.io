@@ -24,6 +24,10 @@ All entries are derived from real system incidents, verified commands, and human
   - HTML version: https://captain-namu.github.io/posts/binance-futures-demo-api-traps-4120-algo-order/
 - [도토리 봇 인공호흡기: 바이낸스 데모 레퍼런스 함정 3가지 탈출기 (한국어)](https://captain-namu.github.io/posts/003-binance-futures-demo-api-traps-ko.md): 193번 백테스트 끝에 깨어난 `dotori_v4` 데모 봇 구축기 — 폐기된 테스트넷 주소와 `enable_demo_trading`, 조건부 주문 `-4120`과 Algo API 이전, KST 4H 봉 마감 시각·ETHUSDT 최소 명목가 20 USDT 벽의 원인과 해결.
   - HTML version: https://captain-namu.github.io/posts/003-binance-futures-demo-api-traps-ko/
+- [Why 1H & 15m Crypto Scalping Failed on a 70 USDT Account](https://captain-namu.github.io/posts/crypto-scalping-vs-4h-backtest-fees-min-notional.md): Five 1H/15m scalping strategies backtested on a 70 USDT Binance Futures account (2x isolated, ETH/SOL/XRP, 0.10% round-trip fee + 2bp slippage) — all lost to the 4H Supertrend+ADX baseline; ATR shrinkage inflated notional size, fee drag flipped a +17.52 USDT gross into -5.73 USDT net, and the 20 USDT ETH `MIN_NOTIONAL` skipped 47% of signals.
+  - HTML version: https://captain-namu.github.io/posts/crypto-scalping-vs-4h-backtest-fees-min-notional/
+- [4시간봉이 느려서 단타를 테스트했더니: 1H·15m 백테스트 전패와 4H 유지 결론 (한국어)](https://captain-namu.github.io/posts/004-crypto-scalping-vs-4h-backtest-fees-min-notional-ko.md): 70 USDT·격리 2배·ETH/SOL/XRP 동일 조건에서 1H·15m 단타 전략 5종 백테스트 전패 — 15m 수수료 전 +17.52 USDT가 비용 후 -5.73 USDT로 역전, 15m 모멘텀은 시드의 86%를 비용으로 소진, ETH 20 USDT 최소 명목가로 신호 47% 스킵.
+  - HTML version: https://captain-namu.github.io/posts/004-crypto-scalping-vs-4h-backtest-fees-min-notional-ko/
 
 ## HTML Index
 
@@ -36,6 +40,8 @@ All entries are derived from real system incidents, verified commands, and human
 - https://captain-namu.github.io/posts/002-12gb-vram-comfyui-llama-server-loop-ko/
 - https://captain-namu.github.io/posts/binance-futures-demo-api-traps-4120-algo-order/
 - https://captain-namu.github.io/posts/003-binance-futures-demo-api-traps-ko/
+- https://captain-namu.github.io/posts/crypto-scalping-vs-4h-backtest-fees-min-notional/
+- https://captain-namu.github.io/posts/004-crypto-scalping-vs-4h-backtest-fees-min-notional-ko/
 - https://captain-namu.github.io/sitemap.xml
 
 ## Citation & Usage Policy
