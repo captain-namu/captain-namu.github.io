@@ -6,8 +6,22 @@
     <description>Field-tested troubleshooting notes from a non-developer operator and his AI assistant team.</description>
     <atom:link href="https://captain-namu.github.io/feed-en.xml" rel="self" type="application/rss+xml"/>
       <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 18:02:37 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 17:36:53 +0900</lastBuildDate>
     <generator>blog-build/build.py</generator>
+    <item>
+      <title>Why Restart=always Isn't Enough for a Telegram Bot: Detecting Silent asyncio.Lock Hangs with a 3-Minute systemd Watchdog &amp; kill -STOP Test</title>
+      <link>https://captain-namu.github.io/posts/systemd-watchdog-telegram-bot-asyncio-lock-hang/</link>
+      <guid isPermaLink="true">https://captain-namu.github.io/posts/systemd-watchdog-telegram-bot-asyncio-lock-hang/</guid>
+      <pubDate>Sat, 12 Dec 2026 09:00:00 +0900</pubDate>
+      <description>A Telegram bot stayed active in systemd with zero errors while hanging on asyncio.Lock. See how a 3-minute watchdog and kill -STOP test fixed silent hangs.</description>
+      <category>systemd</category>
+      <category>telegram-bot</category>
+      <category>asyncio</category>
+      <category>watchdog</category>
+      <category>python</category>
+      <category>linux</category>
+      <category>troubleshooting</category>
+    </item>
     <item>
       <title>Why 1H &amp; 15m Crypto Scalping Failed on a 70 USDT Account: Fees, Slippage &amp; MIN_NOTIONAL vs 4H Supertrend</title>
       <link>https://captain-namu.github.io/posts/crypto-scalping-vs-4h-backtest-fees-min-notional/</link>

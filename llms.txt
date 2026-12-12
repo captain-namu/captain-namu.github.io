@@ -28,6 +28,10 @@ All entries are derived from real system incidents, verified commands, and human
   - HTML version: https://captain-namu.github.io/posts/crypto-scalping-vs-4h-backtest-fees-min-notional/
 - [4시간봉이 느려서 단타를 테스트했더니: 1H·15m 백테스트 전패와 4H 유지 결론 (한국어)](https://captain-namu.github.io/posts/004-crypto-scalping-vs-4h-backtest-fees-min-notional-ko.md): 70 USDT·격리 2배·ETH/SOL/XRP 동일 조건에서 1H·15m 단타 전략 5종 백테스트 전패 — 15m 수수료 전 +17.52 USDT가 비용 후 -5.73 USDT로 역전, 15m 모멘텀은 시드의 86%를 비용으로 소진, ETH 20 USDT 최소 명목가로 신호 47% 스킵.
   - HTML version: https://captain-namu.github.io/posts/004-crypto-scalping-vs-4h-backtest-fees-min-notional-ko/
+- [Restart=always Isn't Enough: Detecting Silent Telegram Bot Hangs with a 3-Minute systemd Watchdog](https://captain-namu.github.io/posts/systemd-watchdog-telegram-bot-asyncio-lock-hang.md): A Telegram bot stayed `active (running)` in systemd with 0 errors in `journalctl` while silently hanging behind a per-chat `asyncio.Lock` + `Semaphore(3)`; fixed with three thin patches (`heartbeat` in `_poll_loop()`, `@_wd_tracked` `busy` marker in `execute_text()`, cooldown + recovery notice) and a 3-minute `systemd --user` timer, verified with `kill -STOP` + 600s heartbeat backdate recovering a new PID in 2 seconds.
+  - HTML version: https://captain-namu.github.io/posts/systemd-watchdog-telegram-bot-asyncio-lock-hang/
+- [봇이 살아 있는데 답이 없을 때: 텔레그램 '무소음 먹통' 3분 자동 복구 워치독 구축기 (한국어)](https://captain-namu.github.io/posts/005-systemd-watchdog-telegram-bot-asyncio-lock-hang-ko.md): `systemd`는 `active`·`journalctl` 오류 0건인데 텔레그램 봇이 무응답인 '무소음 먹통' — 채팅별 `asyncio.Lock`·`Semaphore(3)` 직렬 대기와 `heartbeat` 부재가 원인, 봇 3곳 얇은 패치와 3분 주기 `systemd --user` 워치독(`my-bot-watchdog.timer`)으로 `kill -STOP`·heartbeat 600초 백데이트 시뮬레이션 2초 만에 새 PID 복구 검증.
+  - HTML version: https://captain-namu.github.io/posts/005-systemd-watchdog-telegram-bot-asyncio-lock-hang-ko/
 
 ## HTML Index
 
@@ -42,6 +46,8 @@ All entries are derived from real system incidents, verified commands, and human
 - https://captain-namu.github.io/posts/003-binance-futures-demo-api-traps-ko/
 - https://captain-namu.github.io/posts/crypto-scalping-vs-4h-backtest-fees-min-notional/
 - https://captain-namu.github.io/posts/004-crypto-scalping-vs-4h-backtest-fees-min-notional-ko/
+- https://captain-namu.github.io/posts/systemd-watchdog-telegram-bot-asyncio-lock-hang/
+- https://captain-namu.github.io/posts/005-systemd-watchdog-telegram-bot-asyncio-lock-hang-ko/
 - https://captain-namu.github.io/sitemap.xml
 
 ## Citation & Usage Policy

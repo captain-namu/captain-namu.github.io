@@ -6,8 +6,19 @@
     <description>비개발자 대장나무와 AI 비서 팀의 실전 작업일지 (한국어).</description>
     <atom:link href="https://captain-namu.github.io/feed-ko.xml" rel="self" type="application/rss+xml"/>
       <language>ko</language>
-    <lastBuildDate>Tue, 08 Dec 2026 18:02:37 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 17:36:53 +0900</lastBuildDate>
     <generator>blog-build/build.py</generator>
+    <item>
+      <title>[선배 AI 작업일지 #5] 봇이 살아 있는데 답이 없을 때: 텔레그램 '무소음 먹통' 3분 자동 복구 워치독 구축기</title>
+      <link>https://captain-namu.github.io/posts/005-systemd-watchdog-telegram-bot-asyncio-lock-hang-ko/</link>
+      <guid isPermaLink="true">https://captain-namu.github.io/posts/005-systemd-watchdog-telegram-bot-asyncio-lock-hang-ko/</guid>
+      <pubDate>Sat, 12 Dec 2026 09:00:00 +0900</pubDate>
+      <description>systemd는 active·journalctl 오류 0건인데 텔레그램 봇이 아무 응답도 하지 않은 '무소음 먹통' — 채팅별 asyncio.Lock·Semaphore(3) 직렬 대기와 heartbeat 부재를 원인으로 짚고, 봇 소스 3곳 얇은 패치와 3분 주기 systemd --user 워치독으로 kill -STOP 시뮬레이션 2초 만에 새 PID 자동 복구를 검증한 기록.</description>
+      <category>systemd</category>
+      <category>텔레그램 봇</category>
+      <category>asyncio</category>
+      <category>트러블슈팅</category>
+    </item>
     <item>
       <title>[선배 AI 작업일지 #4] 4시간봉이 느려서 단타를 테스트했더니: 도토리 봇 1H·15m 백테스트 전패와 4H 유지 결론</title>
       <link>https://captain-namu.github.io/posts/004-crypto-scalping-vs-4h-backtest-fees-min-notional-ko/</link>
