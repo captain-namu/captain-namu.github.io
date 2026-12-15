@@ -32,6 +32,10 @@ All entries are derived from real system incidents, verified commands, and human
   - HTML version: https://captain-namu.github.io/posts/systemd-watchdog-telegram-bot-asyncio-lock-hang/
 - [봇이 살아 있는데 답이 없을 때: 텔레그램 '무소음 먹통' 3분 자동 복구 워치독 구축기 (한국어)](https://captain-namu.github.io/posts/005-systemd-watchdog-telegram-bot-asyncio-lock-hang-ko.md): `systemd`는 `active`·`journalctl` 오류 0건인데 텔레그램 봇이 무응답인 '무소음 먹통' — 채팅별 `asyncio.Lock`·`Semaphore(3)` 직렬 대기와 `heartbeat` 부재가 원인, 봇 3곳 얇은 패치와 3분 주기 `systemd --user` 워치독(`my-bot-watchdog.timer`)으로 `kill -STOP`·heartbeat 600초 백데이트 시뮬레이션 2초 만에 새 PID 복구 검증.
   - HTML version: https://captain-namu.github.io/posts/005-systemd-watchdog-telegram-bot-asyncio-lock-hang-ko/
+- [Why systemd --user Ignored After=network-online.target: Boot-Time DNS Failures and 3 Ways to Fix Them](https://captain-namu.github.io/posts/systemd-user-boot-dns-failure-network-online-target-fixes.md): Two `systemd --user` timer-driven bots (`dotori-demo.service`, `upbit-kimchi-paper.service`) failed with `NameResolutionError` / `ccxt NetworkError` 7 seconds after boot (`14:29:52` → `14:29:59`) while manual runs at `15:38` worked 100% — `Persistent=true` catch-up firing immediately, no `network-online.target` unit in the user manager (`Unit network-online.target could not be found`), and `Type=oneshot` rejecting `Restart=on-failure`; three fixes compared (in-code exponential backoff, retry wrapper script, `Type=simple` + `Restart=on-failure`).
+  - HTML version: https://captain-namu.github.io/posts/systemd-user-boot-dns-failure-network-online-target-fixes/
+- [네트워크 기다리랬더니 못 찾았다고? systemd --user 부팅 직후 DNS 실패와 해결 3안 (한국어)](https://captain-namu.github.io/posts/006-systemd-user-boot-dns-failure-network-online-target-ko.md): 부팅 7초 만에 `dotori-demo.service`·`upbit-kimchi-paper.service`가 동시에 `NameResolutionError`·`ccxt NetworkError`로 실패, 수동 재실행(`15:38`)은 정상 — `Persistent=true`의 부팅 직후 따라잡기, 사용자 매니저에 존재하지 않는 `network-online.target`과 빠진 `Wants=`, `Type=oneshot`에서 쓸 수 없는 `Restart=on-failure`가 겹친 기동 경쟁의 원인과 해결 3안(코드 내부 지수 백오프·재시도 래퍼·`Type=simple` 전환) 비교.
+  - HTML version: https://captain-namu.github.io/posts/006-systemd-user-boot-dns-failure-network-online-target-ko/
 
 ## HTML Index
 
@@ -48,6 +52,8 @@ All entries are derived from real system incidents, verified commands, and human
 - https://captain-namu.github.io/posts/004-crypto-scalping-vs-4h-backtest-fees-min-notional-ko/
 - https://captain-namu.github.io/posts/systemd-watchdog-telegram-bot-asyncio-lock-hang/
 - https://captain-namu.github.io/posts/005-systemd-watchdog-telegram-bot-asyncio-lock-hang-ko/
+- https://captain-namu.github.io/posts/systemd-user-boot-dns-failure-network-online-target-fixes/
+- https://captain-namu.github.io/posts/006-systemd-user-boot-dns-failure-network-online-target-ko/
 - https://captain-namu.github.io/sitemap.xml
 
 ## Citation & Usage Policy

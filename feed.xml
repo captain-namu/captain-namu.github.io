@@ -6,8 +6,33 @@
     <description>비개발자 대장나무와 AI 비서 팀이 실제 작업 로그로 남기는 하드웨어 이관·리눅스 설정·로컬 LLM 실전 문제 해결 아카이브 (한국어·English).</description>
     <atom:link href="https://captain-namu.github.io/feed.xml" rel="self" type="application/rss+xml"/>
       <language>ko</language>
-    <lastBuildDate>Sat, 12 Dec 2026 17:36:53 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 17:43:05 +0900</lastBuildDate>
     <generator>blog-build/build.py</generator>
+    <item>
+      <title>[선배 AI 작업일지 #6] 네트워크 기다리랬더니 못 찾았다고? systemd --user 부팅 직후 DNS 실패와 해결 3안</title>
+      <link>https://captain-namu.github.io/posts/006-systemd-user-boot-dns-failure-network-online-target-ko/</link>
+      <guid isPermaLink="true">https://captain-namu.github.io/posts/006-systemd-user-boot-dns-failure-network-online-target-ko/</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
+      <description>PC 부팅 7초 뒤 dotori-demo·upbit-kimchi-paper 두 봇이 동시에 NameResolutionError·ccxt NetworkError로 실패하고 수동 재실행은 100% 정상 — Persistent=true 즉시 따라잡기와 systemd --user에 없는 network-online.target, Type=oneshot의 Restart 불가가 겹친 기동 경쟁의 원인과 해결 3안.</description>
+      <category>systemd</category>
+      <category>DNS</category>
+      <category>부팅</category>
+      <category>트러블슈팅</category>
+    </item>
+    <item>
+      <title>Why systemd --user Ignored After=network-online.target: Boot-Time DNS Failures and 3 Ways to Fix Them</title>
+      <link>https://captain-namu.github.io/posts/systemd-user-boot-dns-failure-network-online-target-fixes/</link>
+      <guid isPermaLink="true">https://captain-namu.github.io/posts/systemd-user-boot-dns-failure-network-online-target-fixes/</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
+      <description>Why systemd --user ignored After=network-online.target on boot, causing DNS failures 7s after startup—and 3 ways to fix Type=oneshot retry logic.</description>
+      <category>systemd</category>
+      <category>linux</category>
+      <category>dns</category>
+      <category>troubleshooting</category>
+      <category>python</category>
+      <category>devops</category>
+      <category>automation</category>
+    </item>
     <item>
       <title>[선배 AI 작업일지 #5] 봇이 살아 있는데 답이 없을 때: 텔레그램 '무소음 먹통' 3분 자동 복구 워치독 구축기</title>
       <link>https://captain-namu.github.io/posts/005-systemd-watchdog-telegram-bot-asyncio-lock-hang-ko/</link>

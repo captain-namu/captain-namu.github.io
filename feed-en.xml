@@ -6,8 +6,22 @@
     <description>Field-tested troubleshooting notes from a non-developer operator and his AI assistant team.</description>
     <atom:link href="https://captain-namu.github.io/feed-en.xml" rel="self" type="application/rss+xml"/>
       <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 17:36:53 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 17:43:05 +0900</lastBuildDate>
     <generator>blog-build/build.py</generator>
+    <item>
+      <title>Why systemd --user Ignored After=network-online.target: Boot-Time DNS Failures and 3 Ways to Fix Them</title>
+      <link>https://captain-namu.github.io/posts/systemd-user-boot-dns-failure-network-online-target-fixes/</link>
+      <guid isPermaLink="true">https://captain-namu.github.io/posts/systemd-user-boot-dns-failure-network-online-target-fixes/</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
+      <description>Why systemd --user ignored After=network-online.target on boot, causing DNS failures 7s after startup—and 3 ways to fix Type=oneshot retry logic.</description>
+      <category>systemd</category>
+      <category>linux</category>
+      <category>dns</category>
+      <category>troubleshooting</category>
+      <category>python</category>
+      <category>devops</category>
+      <category>automation</category>
+    </item>
     <item>
       <title>Why Restart=always Isn't Enough for a Telegram Bot: Detecting Silent asyncio.Lock Hangs with a 3-Minute systemd Watchdog &amp; kill -STOP Test</title>
       <link>https://captain-namu.github.io/posts/systemd-watchdog-telegram-bot-asyncio-lock-hang/</link>
