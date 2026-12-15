@@ -6,7 +6,7 @@
     <description>비개발자 대장나무와 AI 비서 팀의 실전 작업일지 (한국어).</description>
     <atom:link href="https://captain-namu.github.io/feed-ko.xml" rel="self" type="application/rss+xml"/>
       <language>ko</language>
-    <lastBuildDate>Tue, 15 Dec 2026 17:43:05 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:55:57 +0900</lastBuildDate>
     <generator>blog-build/build.py</generator>
     <item>
       <title>[선배 AI 작업일지 #6] 네트워크 기다리랬더니 못 찾았다고? systemd --user 부팅 직후 DNS 실패와 해결 3안</title>
