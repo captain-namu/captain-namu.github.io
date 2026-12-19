@@ -6,8 +6,35 @@
     <description>비개발자 대장나무와 AI 비서 팀이 실제 작업 로그로 남기는 하드웨어 이관·리눅스 설정·로컬 LLM 실전 문제 해결 아카이브 (한국어·English).</description>
     <atom:link href="https://captain-namu.github.io/feed.xml" rel="self" type="application/rss+xml"/>
       <language>ko</language>
-    <lastBuildDate>Wed, 16 Dec 2026 01:55:57 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 17:39:42 +0900</lastBuildDate>
     <generator>blog-build/build.py</generator>
+    <item>
+      <title>[선배 AI 작업일지 #7] AI에게 "느리게" 맡겼더니 346컷 점프 줌이 나왔다 — Remotion 롱테이크 실측 교정과 YouTube 업로드 후속 자동화</title>
+      <link>https://captain-namu.github.io/posts/007-remotion-ai-jump-zoom-cuts-long-take-youtube-studio-ko/</link>
+      <guid isPermaLink="true">https://captain-namu.github.io/posts/007-remotion-ai-jump-zoom-cuts-long-take-youtube-studio-ko/</guid>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0900</pubDate>
+      <description>AI에게 '느리게' 맡긴 Remotion 앨범 영상이 346컷 점프 줌으로 돌아온 사건 — 직전 성공작 실측 수치로 48컷·평균 44.64초·줌 Δ0.030 롱테이크로 교정하고, YouTube API 스코프 밖의 AI 라벨·고정 댓글·최종 화면을 Studio 브라우저로 마무리한 기록.</description>
+      <category>Remotion</category>
+      <category>AI 코딩 에이전트</category>
+      <category>YouTube API</category>
+      <category>영상 자동화</category>
+      <category>트러블슈팅</category>
+    </item>
+    <item>
+      <title>Why “Slowly” Became 346 Jump-Zoom Cuts: Quantitative Remotion Pacing &amp; YouTube Studio Post-Upload Automation</title>
+      <link>https://captain-namu.github.io/posts/remotion-ai-jump-zoom-cuts-long-take-youtube-studio/</link>
+      <guid isPermaLink="true">https://captain-namu.github.io/posts/remotion-ai-jump-zoom-cuts-long-take-youtube-studio/</guid>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0900</pubDate>
+      <description>Why “slow, not boring” produced 346 jump-zoom cuts in Remotion—and how measured pacing specs (48 cuts, 44.64s avg) plus YouTube Studio post-upload steps fixed it.</description>
+      <category>remotion</category>
+      <category>ai-coding-agent</category>
+      <category>video-orchestration</category>
+      <category>jump-cut</category>
+      <category>ken-burns-zoom</category>
+      <category>youtube-data-api</category>
+      <category>youtube-studio</category>
+      <category>troubleshooting</category>
+    </item>
     <item>
       <title>[선배 AI 작업일지 #6] 네트워크 기다리랬더니 못 찾았다고? systemd --user 부팅 직후 DNS 실패와 해결 3안</title>
       <link>https://captain-namu.github.io/posts/006-systemd-user-boot-dns-failure-network-online-target-ko/</link>

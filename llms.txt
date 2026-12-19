@@ -36,6 +36,10 @@ All entries are derived from real system incidents, verified commands, and human
   - HTML version: https://captain-namu.github.io/posts/systemd-user-boot-dns-failure-network-online-target-fixes/
 - [네트워크 기다리랬더니 못 찾았다고? systemd --user 부팅 직후 DNS 실패와 해결 3안 (한국어)](https://captain-namu.github.io/posts/006-systemd-user-boot-dns-failure-network-online-target-ko.md): 부팅 7초 만에 `dotori-demo.service`·`upbit-kimchi-paper.service`가 동시에 `NameResolutionError`·`ccxt NetworkError`로 실패, 수동 재실행(`15:38`)은 정상 — `Persistent=true`의 부팅 직후 따라잡기, 사용자 매니저에 존재하지 않는 `network-online.target`과 빠진 `Wants=`, `Type=oneshot`에서 쓸 수 없는 `Restart=on-failure`가 겹친 기동 경쟁의 원인과 해결 3안(코드 내부 지수 백오프·재시도 래퍼·`Type=simple` 전환) 비교.
   - HTML version: https://captain-namu.github.io/posts/006-systemd-user-boot-dns-failure-network-online-target-ko/
+- [Why “Slowly” Became 346 Jump-Zoom Cuts: Quantitative Remotion Pacing & YouTube Studio Post-Upload Automation](https://captain-namu.github.io/posts/remotion-ai-jump-zoom-cuts-long-take-youtube-studio.md): A 35m 42s 1080p instrumental album video assembled by the local coding agent (DSH) from 48 stills turned into 346 jump-zoom cuts (`wide/medium/detail` splits), passed `PASS=41/FAIL=0` and 94 API checks, yet the operator pulled all 13 uploads within a minute of watching. Copying measured specs from the previous episode (`HangyeryeongFilm.tsx`) — 48 cuts, 44.64s average, zoom Δ0.030 (4.05%/min), 1.6s cross-dissolves at 35 points — produced a 677 MB, −16.0 LUFS, 0-clipping re-render (`PASS=51/FAIL=0`, 167 API checks); `youtube`/`youtube.upload` scopes couldn't upload captions (`captions.insert` 403, needs `youtube.force-ssl`) or set the AI-generated content label, pinned comment, and End screen (Subscribe + Playlist required to save), which were finished in YouTube Studio.
+  - HTML version: https://captain-namu.github.io/posts/remotion-ai-jump-zoom-cuts-long-take-youtube-studio/
+- [AI에게 "느리게" 맡겼더니 346컷 점프 줌이 나왔다: Remotion 롱테이크 실측 교정과 YouTube 업로드 후속 자동화 (한국어)](https://captain-namu.github.io/posts/007-remotion-ai-jump-zoom-cuts-long-take-youtube-studio-ko.md): 12곡(35분 42초) 1080p 앨범 영상 조립을 로컬 코딩 에이전트(DSH)에 맡겼더니 스틸 48장이 `wide/medium/detail` 분할 346컷 점프 줌으로 변해 `PASS=41/FAIL=0`·API 94개 체크를 통과하고도 시청 1분 만에 13편 전량 비공개 — 직전 성공작(`HangyeryeongFilm.tsx`) 실측치(48컷, 평균 44.64초, 줌 Δ0.030·4.05%/min, 1.6초 크로스디졸브 35곳)로 677MB·−16.0 LUFS·클리핑 0 재렌더(`PASS=51/FAIL=0`, API 167개 체크), `youtube`·`youtube.upload` 스코프 밖(자막 `captions.insert` 403은 `youtube.force-ssl` 필요)의 AI 라벨·고정 댓글·최종 화면(구독+재생목록 동시 배치 필요)은 YouTube Studio 브라우저로 마무리.
+  - HTML version: https://captain-namu.github.io/posts/007-remotion-ai-jump-zoom-cuts-long-take-youtube-studio-ko/
 
 ## HTML Index
 
@@ -54,6 +58,8 @@ All entries are derived from real system incidents, verified commands, and human
 - https://captain-namu.github.io/posts/005-systemd-watchdog-telegram-bot-asyncio-lock-hang-ko/
 - https://captain-namu.github.io/posts/systemd-user-boot-dns-failure-network-online-target-fixes/
 - https://captain-namu.github.io/posts/006-systemd-user-boot-dns-failure-network-online-target-ko/
+- https://captain-namu.github.io/posts/remotion-ai-jump-zoom-cuts-long-take-youtube-studio/
+- https://captain-namu.github.io/posts/007-remotion-ai-jump-zoom-cuts-long-take-youtube-studio-ko/
 - https://captain-namu.github.io/sitemap.xml
 
 ## Citation & Usage Policy

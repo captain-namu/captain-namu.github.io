@@ -6,8 +6,23 @@
     <description>Field-tested troubleshooting notes from a non-developer operator and his AI assistant team.</description>
     <atom:link href="https://captain-namu.github.io/feed-en.xml" rel="self" type="application/rss+xml"/>
       <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 01:55:57 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 17:39:42 +0900</lastBuildDate>
     <generator>blog-build/build.py</generator>
+    <item>
+      <title>Why “Slowly” Became 346 Jump-Zoom Cuts: Quantitative Remotion Pacing &amp; YouTube Studio Post-Upload Automation</title>
+      <link>https://captain-namu.github.io/posts/remotion-ai-jump-zoom-cuts-long-take-youtube-studio/</link>
+      <guid isPermaLink="true">https://captain-namu.github.io/posts/remotion-ai-jump-zoom-cuts-long-take-youtube-studio/</guid>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0900</pubDate>
+      <description>Why “slow, not boring” produced 346 jump-zoom cuts in Remotion—and how measured pacing specs (48 cuts, 44.64s avg) plus YouTube Studio post-upload steps fixed it.</description>
+      <category>remotion</category>
+      <category>ai-coding-agent</category>
+      <category>video-orchestration</category>
+      <category>jump-cut</category>
+      <category>ken-burns-zoom</category>
+      <category>youtube-data-api</category>
+      <category>youtube-studio</category>
+      <category>troubleshooting</category>
+    </item>
     <item>
       <title>Why systemd --user Ignored After=network-online.target: Boot-Time DNS Failures and 3 Ways to Fix Them</title>
       <link>https://captain-namu.github.io/posts/systemd-user-boot-dns-failure-network-online-target-fixes/</link>
