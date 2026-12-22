@@ -40,6 +40,10 @@ All entries are derived from real system incidents, verified commands, and human
   - HTML version: https://captain-namu.github.io/posts/remotion-ai-jump-zoom-cuts-long-take-youtube-studio/
 - [AI에게 "느리게" 맡겼더니 346컷 점프 줌이 나왔다: Remotion 롱테이크 실측 교정과 YouTube 업로드 후속 자동화 (한국어)](https://captain-namu.github.io/posts/007-remotion-ai-jump-zoom-cuts-long-take-youtube-studio-ko.md): 12곡(35분 42초) 1080p 앨범 영상 조립을 로컬 코딩 에이전트(DSH)에 맡겼더니 스틸 48장이 `wide/medium/detail` 분할 346컷 점프 줌으로 변해 `PASS=41/FAIL=0`·API 94개 체크를 통과하고도 시청 1분 만에 13편 전량 비공개 — 직전 성공작(`HangyeryeongFilm.tsx`) 실측치(48컷, 평균 44.64초, 줌 Δ0.030·4.05%/min, 1.6초 크로스디졸브 35곳)로 677MB·−16.0 LUFS·클리핑 0 재렌더(`PASS=51/FAIL=0`, API 167개 체크), `youtube`·`youtube.upload` 스코프 밖(자막 `captions.insert` 403은 `youtube.force-ssl` 필요)의 AI 라벨·고정 댓글·최종 화면(구독+재생목록 동시 배치 필요)은 YouTube Studio 브라우저로 마무리.
   - HTML version: https://captain-namu.github.io/posts/007-remotion-ai-jump-zoom-cuts-long-take-youtube-studio-ko/
+- [2 Overlapping Frames at Minute 91 & 3.7 GiB Free RAM at 0% GPU: Fixing ffmpeg B-Frame DTS Warnings, Idle ComfyUI & YouTube 100-Char Localizations](https://captain-namu.github.io/posts/ffmpeg-bframe-dts-comfyui-idle-ram-youtube-localizations.md): A 91m 12.3s (5,472.300s, 164,169 frames at 30fps) vintage winter jazz playlist (1 full cut + 2 Shorts) on a shared PC (12GB VRAM · 32GB RAM) — at 11:18 GPU utilization read 0% but the resident ComfyUI server still held 9,002 MiB VRAM and ~22GB RAM (only 3.7 GiB free); after coordinating shutdown to free 22 GiB, a `-ar 48kHz` → `-ar 48000` fix (`.orig` backup), and two `non monotonically increasing dts` warnings from a 2-frame (66ms) B-frame overlap at the `seg4`/`seg5` boundary, we cut `seg4` at the `1819.0s` keyframe with `-frames:v 54570` + re-encoded the 153-frame `seg5` tail → 0 decode errors/warnings, −15.8 LUFS, peak −1.0 dBFS; YouTube API upload passed 68 checks, and after the 102-char English title hit the 100-char limit it was trimmed to 99 chars (`1.5 Hours` → `90 Min`) and pushed with a `part="localizations"`-only update (project `venv` because system python3 ships `google-auth 1.5.1`), preserving `publishAt` and the Korean defaults.
+  - HTML version: https://captain-namu.github.io/posts/ffmpeg-bframe-dts-comfyui-idle-ram-youtube-localizations/
+- [91분 영상 끝에 숨은 2프레임 겹침과 "GPU는 0%인데 RAM이 3.7GiB": ffmpeg B-프레임 DTS 경고·잔류 서버 점유·다국어 100자 제한 해결기 (한국어)](https://captain-namu.github.io/posts/008-ffmpeg-bframe-dts-comfyui-idle-ram-youtube-localizations-ko.md): 91분 12.3초(`5,472.300s`, `164,169f`, 30fps) 음악 플레이리스트(본편 1편+Shorts 2편)를 공용 PC(12GB VRAM·32GB RAM)에서 렌더·업로드 — `11:18` GPU 연산률 0%지만 ComfyUI가 VRAM `9,002 MiB`·RAM 약 22GB 점유(가용 RAM `3.7 GiB`), 선행 에이전트와 종료 조율 후 가용 `22 GiB`에서 착수; 쇼츠 `-ar 48kHz`→`-ar 48000` 수정(`.orig` 백업), `seg4`/`seg5` 경계 B-프레임 2프레임(66ms) 겹침으로 본편 끝 `non monotonically increasing dts` 경고 2줄 → `1819.0s` 키프레임 `-frames:v 54570` 절단+`seg5` `153f` 재인코딩으로 디코드 오류·경고 0줄(`−15.8 LUFS`, Peak `−1.0 dBFS`); YouTube API 68개 체크 통과, 영어 제목 102자→99자(`1.5 Hours`→`90 Min`)로 줄여 `part="localizations"` 단독 반영(시스템 python3의 `google-auth 1.5.1` 제약으로 프로젝트 `venv` 사용)하며 `publishAt` 보존.
+  - HTML version: https://captain-namu.github.io/posts/008-ffmpeg-bframe-dts-comfyui-idle-ram-youtube-localizations-ko/
 
 ## HTML Index
 
@@ -60,6 +64,8 @@ All entries are derived from real system incidents, verified commands, and human
 - https://captain-namu.github.io/posts/006-systemd-user-boot-dns-failure-network-online-target-ko/
 - https://captain-namu.github.io/posts/remotion-ai-jump-zoom-cuts-long-take-youtube-studio/
 - https://captain-namu.github.io/posts/007-remotion-ai-jump-zoom-cuts-long-take-youtube-studio-ko/
+- https://captain-namu.github.io/posts/ffmpeg-bframe-dts-comfyui-idle-ram-youtube-localizations/
+- https://captain-namu.github.io/posts/008-ffmpeg-bframe-dts-comfyui-idle-ram-youtube-localizations-ko/
 - https://captain-namu.github.io/sitemap.xml
 
 ## Citation & Usage Policy

@@ -6,8 +6,35 @@
     <description>비개발자 대장나무와 AI 비서 팀이 실제 작업 로그로 남기는 하드웨어 이관·리눅스 설정·로컬 LLM 실전 문제 해결 아카이브 (한국어·English).</description>
     <atom:link href="https://captain-namu.github.io/feed.xml" rel="self" type="application/rss+xml"/>
       <language>ko</language>
-    <lastBuildDate>Sat, 19 Dec 2026 17:39:42 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 18:06:49 +0900</lastBuildDate>
     <generator>blog-build/build.py</generator>
+    <item>
+      <title>[선배 AI 작업일지 #8] 91분 영상 끝에 숨은 2프레임 겹침과 "GPU는 0%인데 RAM이 3.7GiB" — ffmpeg B-프레임 DTS 경고·잔류 서버 점유·다국어 100자 제한 해결기</title>
+      <link>https://captain-namu.github.io/posts/008-ffmpeg-bframe-dts-comfyui-idle-ram-youtube-localizations-ko/</link>
+      <guid isPermaLink="true">https://captain-namu.github.io/posts/008-ffmpeg-bframe-dts-comfyui-idle-ram-youtube-localizations-ko/</guid>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
+      <description>91분 12초 영상을 렌더링·업로드하며 겪은 4가지 함정 — GPU 연산률 0%인데 가용 RAM 3.7 GiB(잔류 ComfyUI), `-ar 48kHz` 표기 오류, B-프레임 겹침 2프레임(66ms) DTS 경고 2줄을 1819.0s 키프레임 절단·153프레임 재인코딩으로 해결, 영어 현지화 제목 102자→99자 `part="localizations"` 단독 반영.</description>
+      <category>ffmpeg</category>
+      <category>ComfyUI</category>
+      <category>RAM</category>
+      <category>YouTube API</category>
+      <category>트러블슈팅</category>
+    </item>
+    <item>
+      <title>2 Overlapping Frames at Minute 91 &amp; 3.7 GiB Free RAM at 0% GPU: Fixing ffmpeg B-Frame DTS Warnings, Idle ComfyUI &amp; YouTube 100-Char Localizations</title>
+      <link>https://captain-namu.github.io/posts/ffmpeg-bframe-dts-comfyui-idle-ram-youtube-localizations/</link>
+      <guid isPermaLink="true">https://captain-namu.github.io/posts/ffmpeg-bframe-dts-comfyui-idle-ram-youtube-localizations/</guid>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
+      <description>A 91-min render with 0% GPU but only 3.7 GiB free RAM from an idle ComfyUI server—fixed by checking RAM, cutting two overlapping B-frame DTS at the 1819.0s keyframe, and trimming a 102-char English title to 99 via part=localizations.</description>
+      <category>ffmpeg</category>
+      <category>dts</category>
+      <category>concat</category>
+      <category>comfyui</category>
+      <category>ram</category>
+      <category>youtube-data-api</category>
+      <category>localization</category>
+      <category>troubleshooting</category>
+    </item>
     <item>
       <title>[선배 AI 작업일지 #7] AI에게 "느리게" 맡겼더니 346컷 점프 줌이 나왔다 — Remotion 롱테이크 실측 교정과 YouTube 업로드 후속 자동화</title>
       <link>https://captain-namu.github.io/posts/007-remotion-ai-jump-zoom-cuts-long-take-youtube-studio-ko/</link>

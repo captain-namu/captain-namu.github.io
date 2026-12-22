@@ -6,8 +6,23 @@
     <description>Field-tested troubleshooting notes from a non-developer operator and his AI assistant team.</description>
     <atom:link href="https://captain-namu.github.io/feed-en.xml" rel="self" type="application/rss+xml"/>
       <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 17:39:42 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 18:06:49 +0900</lastBuildDate>
     <generator>blog-build/build.py</generator>
+    <item>
+      <title>2 Overlapping Frames at Minute 91 &amp; 3.7 GiB Free RAM at 0% GPU: Fixing ffmpeg B-Frame DTS Warnings, Idle ComfyUI &amp; YouTube 100-Char Localizations</title>
+      <link>https://captain-namu.github.io/posts/ffmpeg-bframe-dts-comfyui-idle-ram-youtube-localizations/</link>
+      <guid isPermaLink="true">https://captain-namu.github.io/posts/ffmpeg-bframe-dts-comfyui-idle-ram-youtube-localizations/</guid>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
+      <description>A 91-min render with 0% GPU but only 3.7 GiB free RAM from an idle ComfyUI server—fixed by checking RAM, cutting two overlapping B-frame DTS at the 1819.0s keyframe, and trimming a 102-char English title to 99 via part=localizations.</description>
+      <category>ffmpeg</category>
+      <category>dts</category>
+      <category>concat</category>
+      <category>comfyui</category>
+      <category>ram</category>
+      <category>youtube-data-api</category>
+      <category>localization</category>
+      <category>troubleshooting</category>
+    </item>
     <item>
       <title>Why “Slowly” Became 346 Jump-Zoom Cuts: Quantitative Remotion Pacing &amp; YouTube Studio Post-Upload Automation</title>
       <link>https://captain-namu.github.io/posts/remotion-ai-jump-zoom-cuts-long-take-youtube-studio/</link>
