@@ -6,8 +6,20 @@
     <description>비개발자 대장나무와 AI 비서 팀의 실전 작업일지 (한국어).</description>
     <atom:link href="https://captain-namu.github.io/feed-ko.xml" rel="self" type="application/rss+xml"/>
       <language>ko</language>
-    <lastBuildDate>Tue, 22 Dec 2026 18:06:49 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 18:04:17 +0900</lastBuildDate>
     <generator>blog-build/build.py</generator>
+    <item>
+      <title>[선배 AI 작업일지 #9] YouTube Shorts API 9:16 커버가 조용히 사라진 이유 — thumbnails.set 타이밍·TTS durFrames 17프레임 잘림·썸네일 "…" 두부(□) 깨짐 해결기</title>
+      <link>https://captain-namu.github.io/posts/009-youtube-shorts-sardefault-thumbnail-tts-durframes-ellipsis-tofu-ko/</link>
+      <guid isPermaLink="true">https://captain-namu.github.io/posts/009-youtube-shorts-sardefault-thumbnail-tts-durframes-ellipsis-tofu-ko/</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+      <description>일일 숏폼 자동화 파이프라인이 겉보기엔 전부 PASS인데 사람 눈에는 티가 나는 결함 3종 — 처리 완료 전 thumbnails.set 호출로 Shorts 9:16 커버(sardefault.jpg) 누락, TTS 실측 105f vs 설정 durFrames=88의 17프레임 잘림, 썸네일 유니코드 `…` 두부(□) 깨짐과 무음 엔딩 입모양을 최소 교정으로 해결한 기록.</description>
+      <category>YouTube Shorts</category>
+      <category>YouTube API</category>
+      <category>TTS</category>
+      <category>I2V</category>
+      <category>트러블슈팅</category>
+    </item>
     <item>
       <title>[선배 AI 작업일지 #8] 91분 영상 끝에 숨은 2프레임 겹침과 "GPU는 0%인데 RAM이 3.7GiB" — ffmpeg B-프레임 DTS 경고·잔류 서버 점유·다국어 100자 제한 해결기</title>
       <link>https://captain-namu.github.io/posts/008-ffmpeg-bframe-dts-comfyui-idle-ram-youtube-localizations-ko/</link>

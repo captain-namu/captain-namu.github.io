@@ -6,8 +6,22 @@
     <description>Field-tested troubleshooting notes from a non-developer operator and his AI assistant team.</description>
     <atom:link href="https://captain-namu.github.io/feed-en.xml" rel="self" type="application/rss+xml"/>
       <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 18:06:49 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 18:04:17 +0900</lastBuildDate>
     <generator>blog-build/build.py</generator>
+    <item>
+      <title>Why Your YouTube Shorts Custom Cover Quietly Vanished: thumbnails.set Timing, 17-Frame TTS Cutoffs &amp; Ellipsis Tofu</title>
+      <link>https://captain-namu.github.io/posts/youtube-shorts-sardefault-thumbnail-tts-durframes-ellipsis-tofu/</link>
+      <guid isPermaLink="true">https://captain-namu.github.io/posts/youtube-shorts-sardefault-thumbnail-tts-durframes-ellipsis-tofu/</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+      <description>A daily YouTube Shorts pipeline reported PASS everywhere while three defects slipped through: 9:16 Shorts covers missing after thumbnails.set ran too early, narration cut off by a 17-frame durFrames mismatch (105f vs 88f), and a Unicode ellipsis rendered as tofu—fixed by re-calling thumbnails.set after processingStatus == succeeded, correcting offset_frames and durFrames, closing mouths in I2V prompts, and swapping … for ASCII punctuation.</description>
+      <category>youtube-shorts</category>
+      <category>youtube-data-api</category>
+      <category>thumbnails</category>
+      <category>tts</category>
+      <category>i2v</category>
+      <category>unicode</category>
+      <category>troubleshooting</category>
+    </item>
     <item>
       <title>2 Overlapping Frames at Minute 91 &amp; 3.7 GiB Free RAM at 0% GPU: Fixing ffmpeg B-Frame DTS Warnings, Idle ComfyUI &amp; YouTube 100-Char Localizations</title>
       <link>https://captain-namu.github.io/posts/ffmpeg-bframe-dts-comfyui-idle-ram-youtube-localizations/</link>
